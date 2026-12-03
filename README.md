@@ -16,13 +16,13 @@ An AI-driven full-stack negotiation simulation and training platform where auton
 
 ## Project Tracking & Quality Assurance Sheets
 
-All project QA workbooks and Agile tracking reports are included directly in the repository:
+All project QA workbooks and Agile reports are available both **directly on GitHub (readable Markdown tables)** and as **downloadable Excel (`.xlsx`) workbooks**:
 
-| Document | Format | File |
+| Document | Online View (GitHub) | Original Workbook (`.xlsx`) |
 | :--- | :--- | :--- |
-| **Unit Test Plan (UTP Document)** | Microsoft Excel (`.xlsx`) | [`Unit_Test_Plan_3.xlsx`](Unit_Test_Plan_3.xlsx) |
-| **Final Agile Report** | Microsoft Excel (`.xlsx`) | [`Multi_Agent_Negotiation_Simulator_Final_Agile_Report.xlsx`](Multi_Agent_Negotiation_Simulator_Final_Agile_Report.xlsx) |
-| **Defect Tracking Sheet** | Microsoft Excel (`.xlsx`) | [`Defect_Tracker_Template_v0_team4_formatted.xlsx`](Defect_Tracker_Template_v0_team4_formatted.xlsx) |
+| **Unit Test Plan (UTP Document)** | [Open Unit Test Plan (UTP Document)](docs/unit_test_plan.md) | [Download `Unit_Test_Plan_3.xlsx`](Unit_Test_Plan_3.xlsx?raw=true) |
+| **Final Agile Report** | [Open Final Agile Report](docs/agile_report.md) | [Download `Multi_Agent_Negotiation_Simulator_Final_Agile_Report.xlsx`](Multi_Agent_Negotiation_Simulator_Final_Agile_Report.xlsx?raw=true) |
+| **Defect Tracking Sheet** | [Open Defect Tracking Sheet](docs/defect_tracker.md) | [Download `Defect_Tracker_Template_v0_team4_formatted.xlsx`](Defect_Tracker_Template_v0_team4_formatted.xlsx?raw=true) |
 
 ---
 
@@ -442,6 +442,9 @@ When triggered, the mediator advances one step at a time:
 
 ## Documentation
 
+- [`docs/unit_test_plan.md`](docs/unit_test_plan.md) — Online readable view of the Unit Test Plan & Integration Testing cases
+- [`docs/agile_report.md`](docs/agile_report.md) — Online readable view of the Product Backlog, Sprint Backlog, Stand-ups & Retrospections
+- [`docs/defect_tracker.md`](docs/defect_tracker.md) — Online readable view of all logged defects and fixes
 - [`docs/milestone4_report.md`](docs/milestone4_report.md) — Complete Milestone 1–4 architecture, data model, bugs fixed, and Performance Dashboard overview
 - [`docs/Milestone4_Scoring_Testing_Report.md`](docs/Milestone4_Scoring_Testing_Report.md) — Scoring rubric verification and manual testing summary
 - [`docs/Task4_Testing_Report.md`](docs/Task4_Testing_Report.md) — Arena, Practice Mode, and deadlock test report with screenshots
