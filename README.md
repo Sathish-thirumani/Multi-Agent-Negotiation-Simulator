@@ -60,6 +60,8 @@ The platform runs seamlessly **with or without an external LLM API key**: when n
 
 ## Application Screenshots
 
+### Negotiation Studio & Arena
+
 | Scenario Selection | AI vs AI Simulation Mode |
 | :---: | :---: |
 | ![Scenario Selection](docs/screenshots/scenario_selection.png) | ![Simulation Mode](docs/screenshots/simulation_mode.png) |
@@ -70,6 +72,16 @@ The platform runs seamlessly **with or without an external LLM API key**: when n
   <strong>Final Negotiation Outcome &amp; Summary</strong><br/>
   <img src="docs/screenshots/final_result.png" alt="Final Result" width="75%" />
 </p>
+
+### Performance Dashboard (Milestone 4 Analytics)
+
+| Dashboard Overview (KPIs, Trajectory, Quality &amp; Sentiment Wave) |
+| :---: |
+| ![Performance Dashboard Overview](docs/screenshots/dashboard_overview.png) |
+
+| Sessions Table | Scenario Win-Rates, Deadlock Heatmap &amp; Personality Matrix |
+| :---: | :---: |
+| ![Performance Dashboard Sessions](docs/screenshots/dashboard_sessions.png) | ![Performance Dashboard Scenarios](docs/screenshots/dashboard_scenarios.png) |
 
 ---
 
