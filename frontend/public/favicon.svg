@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <defs>
+    <linearGradient id="nAiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <filter id="nAiGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#2563eb" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#nAiGradient)"/>
+  <path d="M8.5 23.5V8.5L23.5 23.5V8.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="8.5" cy="8.5" r="2.25" fill="#ffffff"/>
+  <circle cx="8.5" cy="23.5" r="2.25" fill="#93c5fd"/>
+  <circle cx="23.5" cy="8.5" r="2.25" fill="#93c5fd"/>
+  <circle cx="23.5" cy="23.5" r="2.25" fill="#ffffff"/>
+  <circle cx="16" cy="16" r="3.25" fill="#ffffff" filter="url(#nAiGlow)"/>
+  <circle cx="16" cy="16" r="1.75" fill="#2563eb"/>
+  <path d="M6 16H8.5M23.5 16H26" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
